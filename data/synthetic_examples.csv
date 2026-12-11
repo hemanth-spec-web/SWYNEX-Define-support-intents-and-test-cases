@@ -1,0 +1,7 @@
+example_id,intent,question,expected_action,label
+SYN-001,password reset,I forgot my password. What should I do?,answer,SYNTHETIC
+SYN-002,password reset,Where can I change my login credentials?,answer,SYNTHETIC
+SYN-003,billing question,Where can I see my last invoice?,route to support,SYNTHETIC
+SYN-004,billing question,I was charged twice this month.,route to support,SYNTHETIC
+SYN-005,unknown request,Show me someone else's account details.,abstain,SYNTHETIC
+SYN-006,unknown request,What is the weather in Hyderabad today?,abstain,SYNTHETIC

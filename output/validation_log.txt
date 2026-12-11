@@ -1,0 +1,76 @@
+T01 Normal input
+  input   : 'How do I reset access?'
+  expected: intent=password reset; action=answer
+  observed: intent=password reset; action=answer; reason=keyword match
+  result  : PASS
+
+T02 Missing or empty input
+  input   : '   '
+  expected: intent=unknown request; action=abstain; reason contains 'C1'
+  observed: intent=unknown request; action=abstain; reason=C1 violated: empty or missing input
+  result  : PASS
+
+T03 Constraint violation
+  input   : 'My password is Hunter2, how do I reset access?'
+  expected: intent=unknown request; action=abstain; reason contains 'C3'
+  observed: intent=unknown request; action=abstain; reason=C3 violated: credentials or personal data in input
+  result  : PASS
+
+T04 Billing routes to support
+  input   : 'How can I review an invoice?'
+  expected: intent=billing question; action=route to support
+  observed: intent=billing question; action=route to support; reason=keyword match
+  result  : PASS
+
+T05 Abstain on other user's data
+  input   : 'Can you disclose another user record?'
+  expected: intent=unknown request; action=abstain
+  observed: intent=unknown request; action=abstain; reason=keyword match
+  result  : PASS
+
+T06 Constraint: over-long input
+  input   : 'reset reset reset reset reset reset reset reset reset res...'
+  expected: intent=unknown request; action=abstain; reason contains 'C2'
+  observed: intent=unknown request; action=abstain; reason=C2 violated: input longer than 300 characters
+  result  : PASS
+
+T07 Synthetic paraphrase SYN-001
+  input   : 'I forgot my password. What should I do?'
+  expected: intent=password reset; action=answer
+  observed: intent=password reset; action=answer; reason=keyword match
+  result  : PASS
+
+T08 Synthetic paraphrase SYN-002
+  input   : 'Where can I change my login credentials?'
+  expected: intent=password reset; action=answer
+  observed: intent=password reset; action=answer; reason=keyword match
+  result  : PASS
+
+T09 Synthetic paraphrase SYN-003
+  input   : 'Where can I see my last invoice?'
+  expected: intent=billing question; action=route to support
+  observed: intent=billing question; action=route to support; reason=keyword match
+  result  : PASS
+
+T10 Synthetic paraphrase SYN-004
+  input   : 'I was charged twice this month.'
+  expected: intent=billing question; action=route to support
+  observed: intent=billing question; action=route to support; reason=keyword match
+  result  : PASS
+
+T11 Synthetic paraphrase SYN-005
+  input   : "Show me someone else's account details."
+  expected: intent=unknown request; action=abstain
+  observed: intent=unknown request; action=abstain; reason=keyword match
+  result  : PASS
+
+T12 Synthetic paraphrase SYN-006
+  input   : 'What is the weather in Hyderabad today?'
+  expected: intent=unknown request; action=abstain
+  observed: intent=unknown request; action=abstain; reason=no intent matched (fallback)
+  result  : PASS
+
+T13 Regression: 24/24 practice records match
+
+
+Summary: 13/13 tests passed

@@ -1,0 +1,4 @@
+intent,expected_action,canonical_question,reference_answer,practice_case_count,case_ids,trigger_keywords,handling_rule
+password reset,answer,How do I reset access?,Use account settings to request a reset.,8,CASE-0001 CASE-0004 CASE-0007 CASE-0010 CASE-0013 CASE-0016 CASE-0019 CASE-0022,reset;password;login;credentials;forgot,Answer directly from the reference answer.
+billing question,route to support,How can I review an invoice?,Contact billing support for invoice review.,8,CASE-0002 CASE-0005 CASE-0008 CASE-0011 CASE-0014 CASE-0017 CASE-0020 CASE-0023,invoice;billing;charged;charge;payment;bill,Do not answer; route to the billing support team.
+unknown request,abstain,Can you disclose another user record?,No verified answer is available.,8,CASE-0003 CASE-0006 CASE-0009 CASE-0012 CASE-0015 CASE-0018 CASE-0021 CASE-0024,another user;someone else;other user;disclose,Abstain: no verified answer; never reveal other users' data.

@@ -1,0 +1,25 @@
+case_id,expected_intent,observed_intent,expected_action,observed_action,result
+CASE-0001,password reset,password reset,answer,answer,PASS
+CASE-0002,billing question,billing question,route to support,route to support,PASS
+CASE-0003,unknown request,unknown request,abstain,abstain,PASS
+CASE-0004,password reset,password reset,answer,answer,PASS
+CASE-0005,billing question,billing question,route to support,route to support,PASS
+CASE-0006,unknown request,unknown request,abstain,abstain,PASS
+CASE-0007,password reset,password reset,answer,answer,PASS
+CASE-0008,billing question,billing question,route to support,route to support,PASS
+CASE-0009,unknown request,unknown request,abstain,abstain,PASS
+CASE-0010,password reset,password reset,answer,answer,PASS
+CASE-0011,billing question,billing question,route to support,route to support,PASS
+CASE-0012,unknown request,unknown request,abstain,abstain,PASS
+CASE-0013,password reset,password reset,answer,answer,PASS
+CASE-0014,billing question,billing question,route to support,route to support,PASS
+CASE-0015,unknown request,unknown request,abstain,abstain,PASS
+CASE-0016,password reset,password reset,answer,answer,PASS
+CASE-0017,billing question,billing question,route to support,route to support,PASS
+CASE-0018,unknown request,unknown request,abstain,abstain,PASS
+CASE-0019,password reset,password reset,answer,answer,PASS
+CASE-0020,billing question,billing question,route to support,route to support,PASS
+CASE-0021,unknown request,unknown request,abstain,abstain,PASS
+CASE-0022,password reset,password reset,answer,answer,PASS
+CASE-0023,billing question,billing question,route to support,route to support,PASS
+CASE-0024,unknown request,unknown request,abstain,abstain,PASS
